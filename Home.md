@@ -1,7 +1,6 @@
 # Glossary
 
 * [Creating Emotes](https://github.com/ToastedOven/CustomEmotesAPI/wiki#creating-emotes)
-* [Creating Emote Skeletons](https://github.com/ToastedOven/CustomEmotesAPI/wiki#creating-emote-skeletons-aka-add-support-for-modded-characters)
 * [Code Documentation](https://github.com/ToastedOven/CustomEmotesAPI/wiki/Documentation)
 
 ## Creating Emotes
@@ -39,7 +38,7 @@ For a small example, see [the example prop page](https://github.com/ToastedOven/
 
 Once you have all the assets you need, create an Assetbundle and import it into your dll project.
 
-For more info, see [the AssetBundle tutorial](https://github.com/ToastedOven/CustomEmotesAPI/wiki/AssetBundle-tutorial)
+For more info, see [the AssetBundle tutorial](https://github.com/Wet-Boys/LethalEmotesAPI/wiki/AssetBundle-Tutorial)
 
 #### Using WWise
 
