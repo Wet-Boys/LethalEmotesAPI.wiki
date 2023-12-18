@@ -48,4 +48,4 @@ If your emote is going to contain audio, you will need to import your own sound 
 
 Once you have your Assetbundle(s). All that's left is to import them into the game.
 
-For more info on all the ways to setup an animation with CustomEmotesAPI, see [page for adding custom animations](https://github.com/Wet-Boys/LethalEmotesAPI/wiki/Importing-Custom-Animations-in-Code)
+Please see the [code documentation for all info on import parameters](https://github.com/Wet-Boys/LethalEmotesAPI/wiki/Documentation)
