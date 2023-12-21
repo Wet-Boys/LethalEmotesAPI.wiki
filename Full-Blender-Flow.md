@@ -1,1 +1,1 @@
-NYI
+Not made yet, but the general flow here covers blender in the first 3 minutes https://www.youtube.com/watch?v=6vlX66fjT-M
