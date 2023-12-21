@@ -5,6 +5,10 @@
 
 ## Creating Emotes
 
+### Before You Continue
+
+I created a [basic flow of the process](https://www.youtube.com/watch?v=6vlX66fjT-M) based off of the [example project](https://github.com/Wet-Boys/ExampleLethalCompanyEmoteMod) which I highly recommend checking out if you are confused on specifics.
+
 ### General Flow for Creating Emotes
 
 1. [Rip/Create a humanoid animation in Blender or your modelling program of choice](https://github.com/Wet-Boys/LethalEmotesAPI/wiki#ripcreate-a-humanoid-animation-in-blender)
