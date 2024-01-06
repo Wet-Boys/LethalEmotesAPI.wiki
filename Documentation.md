@@ -120,7 +120,7 @@ AddCustomAnimation takes in a AnimationClipParams, which contains all the values
 ##### BoneMapper.SetAutoWalk
 
 * float speed (sets autoWalkSpeed)
-* bool overrideBaseMovement (sets overrideMoveSpeed)
+* bool overrideBaseMovement (if true, "speed" will instead be a multiplier of the movement input from the player (if the player held W, so .5, they would instead go 1 if the speed is set to 2))
 * bool autoWalk (sets autoWalk 
 * Just a helper function, not much to see here
 
