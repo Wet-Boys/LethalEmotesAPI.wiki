@@ -7,7 +7,7 @@
 
 ### Before You Continue
 
-I created a [basic flow of the process](https://www.youtube.com/watch?v=6vlX66fjT-M) based off of the [example project](https://github.com/Wet-Boys/ExampleLethalCompanyEmoteMod) which I highly recommend checking out if you are confused on specifics.
+I created a [basic flow of the process](https://www.youtube.com/watch?v=GZ6-ufji-Rk) based off of the [example project](https://github.com/Wet-Boys/ExampleLethalCompanyEmoteMod) which I highly recommend checking out if you are confused on specifics.
 
 ### General Flow for Creating Emotes
 
