@@ -22,7 +22,7 @@ I created a [basic flow of the process](https://www.youtube.com/watch?v=VfmFxi7_
 
 For ripping animations from games, you're on your own. It largely varies from game to game.
 
-For creating your own animations, Unsaved Trash created a [boilerplate blender file](https://github.com/Wet-Boys/LethalEmotesAPI/blob/main/UnsavedTrashs_ChadRigTM1.7.5_ScavEdition.blend) back when we worked on RoR2 which contains the default Unity humanoid guy.
+For creating your own animations, Unsaved Trash created a [boilerplate blender file](https://github.com/Wet-Boys/LethalEmotesAPI/blob/main/UnsavedTrashs_ChadRigTM1.7.5_ScavEdition.blend)
 
 For more info, see [the full blender flow](https://github.com/Wet-Boys/LethalEmotesAPI/wiki/Full-Blender-Flow)
 
